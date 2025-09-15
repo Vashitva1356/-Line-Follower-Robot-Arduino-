@@ -22,6 +22,8 @@ It follows a black line on the ground using two IR sensors.
 - IR Sensors: Left → D2, Right → D3  
 - Motor Driver: IN1 → D8, IN2 → D9, IN3 → D10, IN4 → D11
 
+## 💻 Arduino Code
+Complete code in `Line_follower.ino`
 
 ## 🚀 How to Run
 1. Clone repo:  
